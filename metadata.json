@@ -1,0 +1,8 @@
+{
+  "name": "DeepShield AI Platform",
+  "description": "Enterprise deepfake and synthetic media detection console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
